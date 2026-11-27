@@ -3,114 +3,125 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Anamika!</title>
+<title>Happy Birthday Anamika! 🎀</title>
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
-  padding: 18px 12px;
+  padding: 25px 12px;
   background: #fce8ef;
-  color: #35212b;
   font-family: Arial, sans-serif;
+  color: #96536e;
 }
 
-.page {
+.container {
   max-width: 650px;
   margin: auto;
-}
-
-h1, h2 {
-  color: #bd527b;
+  background: #fce8ef;
+  border-radius: 28px;
+  padding: 22px;
   text-align: center;
 }
 
-h1 { font-size: 30px; }
-
-.hero {
-  background: linear-gradient(135deg,#ffd5e3,#fff0f5,#ffc4d8);
-  border-radius: 22px;
-  padding: 28px 12px;
-  text-align: center;
-  box-shadow: 0 4px 15px #d98da955;
-  margin: 20px 0;
-}
-
-.flowers {
-  font-size: 48px;
-  line-height: 1.6;
-}
-
-.hero h2 {
-  color: #a83d69;
-  font-size: 29px;
-  letter-spacing: 4px;
-}
-
-.hero p {
-  color: #96536e;
-  font-size: 17px;
-}
-
-.welcome {
+h1 {
   color: #bd527b;
-  font-size: 25px;
+  font-size: 36px;
+  line-height: 1.35;
+  margin: 8px 0 25px;
+}
+
+h2 {
+  color: #bd527b;
+}
+
+.banner {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 25px;
+  margin: 15px 0 22px;
+  background: #f9cbd9;
+}
+
+.banner svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.intro {
+  font-size: 22px;
   font-weight: bold;
-  text-align: center;
+  color: #bd527b;
+  line-height: 1.5;
 }
 
 .subtitle {
-  text-align: center;
-  color: #96536e;
-  font-size: 18px;
+  font-size: 19px;
+  line-height: 1.7;
 }
 
 hr {
   border: 0;
-  border-top: 2px solid #e9b5c8;
-  margin: 28px 0;
+  border-top: 2px solid #e9c2d0;
+  margin: 35px 0;
 }
 
-.tabs {
+.choose {
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.buttons {
   display: flex;
-  gap: 7px;
-  margin: 20px 0;
+  gap: 8px;
+  margin-bottom: 25px;
 }
 
 button {
   cursor: pointer;
-  font-size: 15px;
-  font-weight: bold;
-  border-radius: 30px;
-  padding: 13px 8px;
-  border: 1px solid #e5b5c7;
-}
-
-.tab {
-  flex: 1;
-  background: transparent;
-  color: #96536e;
-}
-
-.tab.active {
-  background: #242124;
-  color: white;
-}
-
-.card {
-  background: #fff8fa;
-  border-radius: 25px;
-  padding: 22px;
-  margin: 15px 0;
-  line-height: 1.7;
+  border: 2px solid #e5c6d1;
+  border-radius: 35px;
+  padding: 15px 8px;
   font-size: 17px;
+  flex: 1;
+  background: #fff8fa;
+  color: #80566a;
+  font-weight: bold;
 }
 
-.card h2 {
+button.active,
+.secret-btn {
+  background: #0aa64b;
+  color: white;
+  border-color: #0aa64b;
+}
+
+.surprise-card {
+  background: #fff8fa;
+  padding: 22px;
+  border-radius: 28px;
   text-align: left;
-  font-size: 27px;
-  margin-top: 0;
+  color: #171717;
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.surprise-card h2 {
+  font-size:  thirty;
+  font-size: 30px;
+  margin: 0 0 15px;
+}
+
+.surprise-card ul {
+  padding-left: 28px;
+}
+
+.surprise-card li {
+  margin: 4px 0;
 }
 
 .highlight {
@@ -118,48 +129,195 @@ button {
   font-weight: bold;
 }
 
-.surprise {
-  text-align: center;
+.last-title {
+  font-size: 36px;
+  margin-bottom: 25px;
 }
 
-.secret-button {
+.secret-btn {
   width: 100%;
-  background: #242124;
-  color: white;
-  font-size: 17px;
-  margin: 12px 0;
+  padding: 18px;
+  font-size: 19px;
 }
 
 .secret {
   display: none;
+  background: #fff8fa;
+  border-radius: 25px;
+  padding: 24px;
+  margin-top: 20px;
+  text-align: left;
+  font-size: 19px;
+  line-height: 1.8;
+  color: #96536e;
+}
+
+.secret h2 {
   text-align: center;
 }
 
 footer {
-  text-align: center;
-  color: #96536e;
-  padding: 15px 0;
+  font-size: 19px;
+  margin: 28px 0 5px;
+  line-height: 1.6;
+}
+
+@media(max-width: 480px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .container {
+    padding: 14px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  .choose {
+    font-size: 28px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 13px 4px;
+  }
+
+  .surprise-card {
+    font-size: 17px;
+    padding: 18px;
+  }
+
+  .last-title {
+    font-size: 29px;
+  }
 }
 </style>
 </head>
 
 <body>
-<div class="page">
 
-<h1>🎀 HEY ANAMIKA! 🎀<br>
-HAPPY BIRTHDAY!!</h1>
+<div class="container">
 
-<div class="hero">
-  <div class="flowers">
-    🌷💐🌷　💗　🎀
-  </div>
-  <h2>HAPPY<br>BIRTHDAY</h2>
-  <div class="flowers">🌸　💕　🍒　🌸</div>
+<h1>
+🎀 HEY ANAMIKA! 🎀<br>
+HAPPY BIRTHDAY!!
+</h1>
+
+<!-- FLOWER BIRTHDAY BANNER -->
+<div class="banner">
+<svg viewBox="0 0 600 410" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+  <linearGradient id="pink" x2="1" y2="1">
+    <stop stop-color="#ffe5ed"/>
+    <stop offset="1" stop-color="#f5b9cc"/>
+  </linearGradient>
+  <linearGradient id="ribbon" x2="1" y2="1">
+    <stop stop-color="#f58b9c"/>
+    <stop offset="1" stop-color="#d84e72"/>
+  </linearGradient>
+</defs>
+
+<rect width="600" height="410" fill="url(#pink)"/>
+
+<!-- small petals -->
+<g fill="#fff8fa">
+  <circle cx="170" cy="50" r="8"/>
+  <circle cx="178" cy="43" r="8"/>
+  <circle cx="186" cy="50" r="8"/>
+  <circle cx="178" cy="59" r="8"/>
+  <circle cx="400" cy="75" r="8"/>
+  <circle cx="408" cy="68" r="8"/>
+  <circle cx="416" cy="75" r="8"/>
+  <circle cx="408" cy="84" r="8"/>
+  <circle cx="350" cy="320" r="8"/>
+  <circle cx="358" cy="313" r="8"/>
+  <circle cx="366" cy="320" r="8"/>
+  <circle cx="358" cy="329" r="8"/>
+</g>
+
+<!-- floating heart -->
+<path d="M270 65 C245 35 215 70 270 112 C325 70 295 35 270 65"
+fill="#ffb6ca"/>
+
+<!-- tulip bouquet stems -->
+<g stroke="#478b55" stroke-width="7" fill="none">
+  <path d="M65 350 Q75 210 75 100"/>
+  <path d="M90 350 Q105 220 115 130"/>
+  <path d="M115 350 Q120 220 150 115"/>
+</g>
+
+<!-- leaves -->
+<g fill="#5b9b64">
+  <path d="M75 275 Q25 235 50 205 Q85 220 75 275"/>
+  <path d="M100 300 Q145 245 160 265 Q140 305 100 300"/>
+  <path d="M110 250 Q65 205 85 180 Q120 195 110 250"/>
+</g>
+
+<!-- tulips -->
+<g fill="#ee819d">
+  <path d="M52 110 Q45 60 68 78 Q75 43 90 79 Q110 53 105 112 Q80 145 52 110"/>
+  <path d="M95 145 Q85 90 108 108 Q120 70 135 112 Q155 90 151 147 Q123 177 95 145"/>
+  <path d="M135 120 Q130 75 148 90 Q160 58 174 92 Q190 80 182 130 Q158 153 135 120"/>
+</g>
+
+<!-- wrapping paper -->
+<path d="M35 205 Q110 185 170 230 L155 365 Q80 385 35 345Z"
+fill="#fff5f7" stroke="#e7a5b8" stroke-width="3"/>
+<g fill="#8c6875">
+  <circle cx="65" cy="245" r="5"/>
+  <circle cx="120" cy="260" r="5"/>
+  <circle cx="90" cy="300" r="5"/>
+  <circle cx="140" cy="335" r="5"/>
+</g>
+
+<!-- ribbon -->
+<path d="M105 235 Q50 210 40 245 Q65 270 105 250 Q70 285 80 310 Q115 285 115 255"
+fill="url(#ribbon)"/>
+
+<!-- cake -->
+<path d="M435 265 Q430 235 470 230 L550 230 Q585 245 570 275 L560 345 Q500 365 440 345Z"
+fill="#fff8ef"/>
+<path d="M435 270 Q450 245 465 265 Q485 240 500 265 Q520 240 540 265 Q560 245 575 270"
+fill="#fff"/>
+<path d="M470 230 Q450 195 470 180 Q490 170 500 205 Q520 165 540 190 Q560 210 550 230"
+fill="#f05d65"/>
+<path d="M480 230 Q500 215 520 230" fill="none" stroke="#e5a1a6" stroke-width="5"/>
+
+<!-- cherries -->
+<circle cx="485" cy="210" r="13" fill="#d9364f"/>
+<circle cx="530" cy="205" r="13" fill="#d9364f"/>
+<path d="M485 197 Q490 175 505 180 M530 192 Q530 170 510 175"
+fill="none" stroke="#438a51" stroke-width="4"/>
+
+<!-- ribbons in background -->
+<path d="M300 155 Q390 230 480 150 Q540 95 580 125"
+fill="none" stroke="url(#ribbon)" stroke-width="13"/>
+<path d="M220 355 Q310 295 390 350 Q440 380 480 340"
+fill="none" stroke="url(#ribbon)" stroke-width="12"/>
+
+<!-- birthday lettering -->
+<text x="330" y="195" text-anchor="middle"
+font-family="Georgia" font-size="27"
+letter-spacing="12" fill="#a66c38">HAPPY</text>
+
+<text x="330" y="245" text-anchor="middle"
+font-family="Georgia" font-size="48"
+letter-spacing="5" fill="#a66c38">BIRTHDAY</text>
+
+<text x="330" y="278" text-anchor="middle"
+font-size="9" letter-spacing="7" fill="#c48e9e">
+CELEBRATE YOUR DAY
+</text>
+
+</svg>
 </div>
 
-<p class="subtitle">Aaj ka din sirf tumhare naam! 💗</p>
+<p class="intro">Aaj ka din sirf tumhare naam! 💗</p>
 
-<p class="welcome">Welcome to your birthday special!</p>
+<p class="intro">Welcome to your birthday special!</p>
 
 <p class="subtitle">
 Before you continue, please control your excitement. 😂
@@ -167,76 +325,104 @@ Before you continue, please control your excitement. 😂
 
 <hr>
 
-<h1>Choose your surprise 👀</h1>
+<h2 class="choose">Choose your surprise 👀</h2>
 
-<div class="tabs">
-  <button class="tab active" onclick="showTab('comedy',this)">😂 Comedy</button>
-  <button class="tab" onclick="showTab('awards',this)">🏆 Awards</button>
-  <button class="tab" onclick="showTab('emotions',this)">💌 Emotions</button>
+<div class="buttons">
+  <button id="comedyBtn" class="active"
+  onclick="showTab('comedy')">😂 Comedy</button>
+
+  <button id="awardsBtn"
+  onclick="showTab('awards')">🏆 Awards</button>
+
+  <button id="emotionsBtn"
+  onclick="showTab('emotions')">💌 Emotions</button>
 </div>
 
-<div class="card" id="comedy">
-  <h2>Breaking News! 📰</h2>
-  <b>Breaking: Anamika turns another year older!</b>
-  <p>Sources confirm:</p>
-  <ul>
-    <li>Drama level: 1000%</li>
-    <li>Maturity level: Still loading... ⏳</li>
-    <li>Attitude: Unlimited subscription 😂</li>
-    <li>Cuteness: Unfortunately, not refundable!</li>
-  </ul>
-  <p class="highlight">Madam, thoda normal bhi raha karo! 🤣</p>
+<div class="surprise-card">
+
+<div id="comedy">
+<h2>Breaking News! 📰</h2>
+
+<strong>Breaking: Anamika turns another year older!</strong>
+
+<p>Sources confirm:</p>
+
+<ul>
+<li>Drama level: 1000%</li>
+<li>Maturity level: Still loading... ⏳</li>
+<li>Attitude: Unlimited subscription 😂</li>
+<li>Cuteness: Unfortunately, not refundable!</li>
+</ul>
+
+<p class="highlight">
+Madam, thoda normal bhi raha karo! 🤣
+</p>
 </div>
 
-<div class="card" id="awards" hidden>
-  <h2>The Anamika Awards 🏆</h2>
-  🥇 Best in making everyone laugh.<br>
-  🥈 Lifetime achievement in bakbak.<br>
-  🥉 Most dramatic entry in every situation.<br>
-  👑 Official Queen of our pagal gang!
-  <p class="highlight">
-  Congratulations! Koi competition hi nahi hai tumhara! 😂
-  </p>
+<div id="awards" style="display:none">
+<h2>The Anamika Awards 🏆</h2>
+
+<p>🥇 Best in making everyone laugh.</p>
+<p>🥈 Lifetime achievement in bakbak.</p>
+<p>🥉 Most dramatic entry in every situation.</p>
+<p>👑 Official Queen of our pagal gang!</p>
+
+<p class="highlight">
+Congratulations! Koi competition hi nahi hai tumhara! 😂
+</p>
 </div>
 
-<div class="card" id="emotions" hidden>
-  <h2>A Little Heart Talk 💌</h2>
-  Mazak apni jagah, but honestly...
-  <p>
-  You're one of those people who make ordinary days memorable.
-  Tumhari friendship, hasi aur pagalpan bahut special hai.
-  </p>
-  <p>
-  Hamesha aisi hi rehna. Keep smiling, keep shining and never lose
-  your beautiful craziness. ❤️
-  </p>
+<div id="emotions" style="display:none">
+<h2>A Little Heart Talk 💌</h2>
+
+<p>Mazak apni jagah, but honestly...</p>
+
+<p>
+You're one of those people who make ordinary days memorable.
+Tumhari friendship, hasi aur pagalpan bahut special hai.
+</p>
+
+<p>
+Hamesha aisi hi rehna. Keep smiling, keep shining and never lose your beautiful craziness. ❤️
+</p>
+</div>
+
 </div>
 
 <hr>
 
-<div class="surprise">
-  <h1>One Last Surprise 🎁</h1>
-  <button class="secret-button" onclick="toggleSecret()">
-    Open your secret message 💌
-  </button>
-</div>
+<h2 class="last-title">One Last Surprise 🎁</h2>
 
-<div class="card secret" id="secret">
-  <h2 style="text-align:center">ANAMIKA ❤️</h2>
-  <b>Ek baat yaad rakhna...</b>
-  <p>
-  Chahe kitni bhi silly fights ho, kitni bhi bakbak ho,
-  friendship mein tumhari jagah special hai.
-  </p>
-  <p>
-  Aur haan, duniya mein tum jaisi ek hi piece hai…
-  thankfully! 😂❤️
-  </p>
-  <p>
-  Apni iss pagal si smile ko kabhi mat khona, because you make
-  life a little more beautiful just by being you. 🌷
-  </p>
-  <h3>HAPPY BIRTHDAY ONCE AGAIN! 🥳</h3>
+<button class="secret-btn" onclick="toggleSecret()">
+Open your secret message 💌
+</button>
+
+<div class="secret" id="secretMessage">
+
+<h2>ANAMIKA ❤️</h2>
+
+<strong>Ek baat yaad rakhna...</strong>
+
+<p>
+Chahe kitni bhi silly fights ho, kitni bhi bakbak ho,
+friendship mein tumhari jagah special hai.
+</p>
+
+<p>
+<strong>
+Aur haan, duniya mein tum jaisi ek hi piece hai… thankfully! 😂❤️
+</strong>
+</p>
+
+<p>
+Apni iss pagal si smile ko kabhi mat khona,
+because you make life a little more beautiful just by being you. 🌷
+</p>
+
+<h3 style="text-align:center;color:#bd527b">
+HAPPY BIRTHDAY ONCE AGAIN! 🥳
+</h3>
+
 </div>
 
 <footer>
@@ -246,30 +432,26 @@ Made specially for Anamika • With love & pagalpan 🎀
 </div>
 
 <script>
-function showTab(id, button) {
-  document.getElementById("comedy").hidden = true;
-  document.getElementById("awards").hidden = true;
-  document.getElementById("emotions").hidden = true;
+function showTab(tab) {
 
-  document.getElementById(id).hidden = false;
+  const tabs = ["comedy", "awards", "emotions"];
 
-  document.querySelectorAll(".tab").forEach(btn => {
-    btn.classList.remove("active");
+  tabs.forEach(function(name) {
+    document.getElementById(name).style.display =
+      name === tab ? "block" : "none";
+
+    document.getElementById(name + "Btn")
+      .classList.toggle("active", name === tab);
   });
-
-  button.classList.add("active");
 }
 
 function toggleSecret() {
-  const message = document.getElementById("secret");
-  const button = document.querySelector(".secret-button");
+  const message = document.getElementById("secretMessage");
 
   if (message.style.display === "block") {
     message.style.display = "none";
-    button.textContent = "Open your secret message 💌";
   } else {
     message.style.display = "block";
-    button.textContent = "Close your secret message 💗";
   }
 }
 </script>
